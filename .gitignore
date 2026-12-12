@@ -25,7 +25,9 @@ config/.config/karabiner/automatic_backups
 config/.config/karabiner/assets
 
 # lazygit
-config/Library/Application Support/lazygit/state.yml
+!config/Library/Application Support/lazygit/config.yml
+config/Library/Application Support/lazygit/*.yml
+config/Library/Application Support/lazygit/*.lock
 
 # ssh
 config/.ssh/id*
