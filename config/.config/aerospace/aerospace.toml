@@ -39,7 +39,6 @@ on-window-detected = [
         if = '''
         test %{app-bundle-id} = dev.zed.Zed \
             || test %{app-bundle-id} = com.mitchellh.ghostty \
-            || test %{app-bundle-id} = com.superlogical.rex \
             || test %{app-bundle-id} = dev.kdrag0n.MacVirt \
             || test %{app-name} ~= xcode
         ''',
@@ -118,7 +117,7 @@ alt-shift-j = 'move down'
 alt-shift-k = 'move up'
 alt-shift-l = 'move right'
 
-alt-enter = 'exec-and-forget open -a /Applications/Rex.app'
+alt-enter = 'exec-and-forget open -a /Applications/Ghostty.app'
 alt-backslash = 'exec-and-forget open -a Launchpad'
 
 alt-shift-minus = 'resize smart -50'
