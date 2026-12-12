@@ -1,13 +1,22 @@
 {
+  "show_edit_predictions": false,
+  "agent": {
+    "default_model": {
+      "provider": "zed.dev",
+      "model": "gpt-6-luna",
+      "enable_thinking": true,
+      "effort": "medium",
+    },
+    "favorite_models": [],
+    "model_parameters": [],
+  },
   "icon_theme": {
     "mode": "dark",
     "light": "Zed (Default)",
     "dark": "Zed (Default)",
   },
   "disable_ai": false,
-  "agent": {
-    "enabled": false,
-  },
+
   "edit_predictions": {
     "provider": "zed",
   },
@@ -116,7 +125,7 @@
   "buffer_font_family": "Liga SFMono Nerd Font",
   "ui_font_family": "SF Pro Text",
   "ui_font_size": 13.5,
-  "buffer_font_size": 15,
+  "buffer_font_size": 13,
   "buffer_font_weight": 500,
   "buffer_font_features": {
     "calt": false,
