@@ -27,6 +27,7 @@ config/.config/karabiner/assets
 # lazygit
 !config/Library/Application Support/lazygit/config.yml
 config/Library/Application Support/lazygit/*.yml
+config/Library/Application Support/lazygit/*.json
 config/Library/Application Support/lazygit/*.lock
 
 # ssh
