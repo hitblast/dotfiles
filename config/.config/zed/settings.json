@@ -100,8 +100,8 @@
   },
   "bottom_dock_layout": "right_aligned",
   "centered_layout": {
-    "left_padding": 0.2,
-    "right_padding": 0.2,
+    "left_padding": 0.1,
+    "right_padding": 0.1,
   },
   "git": {
     "inline_blame": {
