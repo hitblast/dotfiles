@@ -4,6 +4,11 @@
     "light": "Gram (Default)",
     "dark": "Gram (Default)",
   },
+  "theme": {
+    "mode": "dark",
+    "dark": "Zedokai Classic",
+    "light": "0x96f Theme"
+  },
   "use_system_window_tabs": true,
   "confirm_quit": false,
   "base_keymap": "VSCode",

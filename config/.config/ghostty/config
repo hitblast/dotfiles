@@ -18,7 +18,7 @@ minimum-contrast = 2
 mouse-hide-while-typing = true
 
 # theme
-theme = light:"Xcode Light",dark:"Gruber Darker"
+theme = "Monokai Classic"
 
 # window
 window-colorspace = display-p3
