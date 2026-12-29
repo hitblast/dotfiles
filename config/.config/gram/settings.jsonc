@@ -170,6 +170,12 @@
     "**/node_modules",
   ],
   "lsp": {
+    "rust-analyzer": {
+      "binary": {
+        "path": "~/.cargo/bin/rust-analyzer",
+        "ignore_system_version": false
+      }
+    },
     "json-language-server": {
       "settings": {
         "json": {

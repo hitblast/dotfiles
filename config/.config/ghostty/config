@@ -1,6 +1,6 @@
 # font
 font-family = "Liga SFMono Nerd Font"
-font-size = 15
+font-size = 14
 font-thicken = true
 font-feature = -calt, -liga
 
@@ -22,12 +22,12 @@ theme = "Monokai Classic"
 
 # window
 window-colorspace = display-p3
-window-padding-x = 9
-window-padding-y = 9
+window-padding-x = 5
+window-padding-y = 6
 
 # macOS-specific settings
 macos-icon = xray
-macos-titlebar-style = transparent
+macos-titlebar-style = hidden
 macos-titlebar-proxy-icon = hidden
 macos-window-shadow = true
 
