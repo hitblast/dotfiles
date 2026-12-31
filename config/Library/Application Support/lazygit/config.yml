@@ -1,3 +1,4 @@
+disableStartupPopups: true
 git:
   diffRenderers:
     - command: delta --paging=never
