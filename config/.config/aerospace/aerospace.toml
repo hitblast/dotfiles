@@ -60,13 +60,14 @@ on-window-detected = [
     {
         if = '''
         test %{app-name} ~= aseprite \
-            || test %{app-name} = com.canva.affinity
+            || test %{app-name} ~= affinity
         ''',
         run = 'move-node-to-workspace O',
     },
     {
         if = '''
         test %{app-bundle-id} = dev.vencord.vesktop \
+            || test %{app-bundle-id} = com.hnc.Discord \
             || test %{app-bundle-id} = ru.keepcoder.Telegram \
             || test %{app-bundle-id} = com.apple.mail \
             || test %{app-bundle-id} = net.whatsapp.WhatsApp \
